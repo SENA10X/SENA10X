@@ -1,7 +1,7 @@
 # SENA
 
-Vibe coding, tools, experiments.
-
-Things I wanted to build.
+Building tools, experiments, and things nobody asked for.
 
 > 神は細部に宿る。
+
+`Vibe coding / Tools / Experiments`
