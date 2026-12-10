@@ -1,4 +1,4 @@
-# SENA
+# SĒNA
 
 Building tools, experiments, and things nobody asked for.
 
